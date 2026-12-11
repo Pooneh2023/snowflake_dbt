@@ -3,7 +3,7 @@ sources:
 
     - name: weather_data
       database: ANALYTICS
-      schema: RAW
+      schema: RAM
       tables:
         - name: weather_daily_raw
         - name: weather_hourly_raw
